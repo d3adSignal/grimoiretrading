@@ -10,17 +10,17 @@ css/styles.css  All styling. Colors are at the top under :root
 images/         Logo goes here. Add product photos here too
 ```
 
-## Before you publish: replace the placeholders
+## Links used on the site
 
-Use find-and-replace across all three `.html` files:
+These appear in all three `.html` files. To change one, find-and-replace it across those files.
 
-| Find | Replace with |
+| What | Current value |
 | --- | --- |
-| `hello@example.com` | Your real email address |
-| `https://www.tcgplayer.com/` | Your TCGPlayer storefront URL |
-| `https://www.instagram.com/` | Your Instagram profile URL |
-| `https://www.facebook.com/` | Your Facebook page URL |
-| `https://discord.gg/` | Your Discord invite link |
+| Email | `jason@grimoiretrading.com` |
+| TCGPlayer store | `https://grimoiretrading.tcgplayerpro.com/` |
+| Instagram | `https://www.instagram.com/grimoiretradingco` |
+| Facebook | `https://www.facebook.com/profile.php?id=61593539513476` |
+| Discord | `https://discord.gg/gqsPPhMFy4` |
 
 ## Adding your logo
 
