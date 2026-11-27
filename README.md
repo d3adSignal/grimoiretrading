@@ -22,11 +22,10 @@ These appear in all three `.html` files. To change one, find-and-replace it acro
 | Facebook | `https://www.facebook.com/profile.php?id=61593539513476` |
 | Discord | `https://discord.gg/gqsPPhMFy4` |
 
-## Adding your logo
+## Logo
 
-Save your logo as `images/logo.svg` to replace the placeholder.
-If your logo is a PNG, save it as `images/logo.png` and replace `images/logo.svg` with `images/logo.png` in all three HTML files.
-If your logo already includes the store name, delete the text `Grimoire Trading Co.` that follows the logo `<img>` in each header.
+The site uses `images/logo.png` (header badge), `images/favicon.png` (browser tab) and `images/apple-touch-icon.png` (phone home screen).
+They were trimmed and resized from the original `Jason'sLogo.png`, which stays on your computer and is not published.
 
 ## Adding product photos
 

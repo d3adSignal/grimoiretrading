@@ -1,3 +1,6 @@
 # Local tooling and macOS clutter — not part of the website
 .claude/
 .DS_Store
+
+# Original full-size logo files (the site uses the trimmed images/logo.png)
+images/Jason'sLogo*.png
