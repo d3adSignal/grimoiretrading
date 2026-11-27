@@ -54,3 +54,8 @@ To preview locally, open `index.html` in a browser, or run:
 ```bash
 python3 -m http.server 8765
 ```
+
+## After changing styles.css
+
+Bump the number in `css/styles.css?v=2` (to `v=3`, and so on) in all three HTML files.
+GitHub Pages lets browsers reuse the old stylesheet for 10 minutes, and the new number makes them fetch the update right away.
