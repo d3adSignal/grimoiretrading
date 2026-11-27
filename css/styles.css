@@ -641,9 +641,40 @@ p {
 
 .about {
   display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 56px;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: 64px;
   align-items: center;
+}
+
+/* Large logo crest with a soft arcane glow behind it */
+.about-logo {
+  position: relative;
+  display: flex;
+  justify-content: center;
+  isolation: isolate;
+}
+
+.about-logo::before {
+  content: "";
+  position: absolute;
+  inset: -12% -8%;
+  background: radial-gradient(closest-side, rgba(139, 92, 246, 0.4), rgba(242, 189, 80, 0.12) 60%, transparent 80%);
+  z-index: -1;
+}
+
+.about-logo img {
+  width: 100%;
+  max-width: 320px;
+  height: auto;
+  border-radius: 20px;
+  box-shadow:
+    0 0 0 1px rgba(242, 189, 80, 0.6),
+    0 0 0 8px rgba(242, 189, 80, 0.08),
+    0 30px 60px -24px rgba(0, 0, 0, 0.8);
+}
+
+.about .game-list {
+  margin-top: 28px;
 }
 
 .about h2 {
@@ -822,6 +853,10 @@ p {
   .about {
     grid-template-columns: 1fr;
     gap: 40px;
+  }
+
+  .about-logo img {
+    max-width: 220px;
   }
 }
 
